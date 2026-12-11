@@ -20,7 +20,7 @@ Sistem terdiri dari lima komponen:
 [ISI: diagram arsitektur singkat atau tautan ke gambar]
 
 ## 3. Data
-- Berkas: `data/DATASET_Efisiensi_Energi_Rumah_Tangga.xlsx` (1.000 baris).
+- Berkas: `data/DATASET Efisiensi Energi Rumah Tangga.xlsx` (1.000 baris).
 - Sumber dan lisensi: lihat `data/README.md`.
 - Label efisiensi (Efisien, Sedang, Boros) dibuat dari tersil `EnergyConsumption`. Kolom itu tidak dipakai sebagai fitur.
 
