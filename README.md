@@ -1,10 +1,10 @@
-# Klasifikasi Efisiensi Energi Rumah Tangga (UAS Kecerdasan Buatan)
+# Sistem Cerdas Klasifikasi Efisiensi Energi Rumah Tangga Menggunakan HistGradientBoosting dan Explainable Boosting Machine serta Certainty Factor
 
 Mata kuliah Kecerdasan Buatan (EEA63032), Proyek Final (UAS).
-Nama: [ISI NAMA] | NIM: [ISI NIM]
+Nama: Nurul Mulya Azahra | NIM: E1E125095
 
 ## 1. Masalah
-[ISI: masalah pemborosan listrik rumah tangga di Kendari / Sulawesi Tenggara, siapa penggunanya, data apa yang dibutuhkan. 3 sampai 5 kalimat.]
+Penghuni rumah tangga sulit menilai apakah penggunaan listriknya efisien atau boros, terutama pada pemakaian AC dan lampu. Sistem ini mengklasifikasikan efisiensi energi menjadi tiga kelas (Efisien, Sedang, Boros) dengan HistGradientBoosting dan Explainable Boosting Machine, lalu memberi rekomendasi tindakan melalui aturan IF–THEN dengan forward chaining dan certainty factor. Penggunanya adalah penghuni rumah tangga, dengan data suhu, kelembapan, luas bangunan, jumlah penghuni, status AC dan lampu, energi terbarukan, waktu, dan konsumsi energi. Data bersifat sintetis (1.000 baris), sehingga sistem ini adalah prototipe.
 
 ## 2. Sistem
 Sistem terdiri dari lima komponen:
